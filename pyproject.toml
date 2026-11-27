@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "winner-truncated-inference"
+version = "0.1.0"
+description = "Stable conditional Gaussian intervals after selecting the largest observation"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.scripts]
+winner-inference-demo = "winner_inference.experiment:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
